@@ -56,7 +56,7 @@ WHERE payment_status = 'Successful';
 
 ## Tools Used
 
-- Oracle SQL
+- MY SQL
 
 ## Author
 
