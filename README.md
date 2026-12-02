@@ -1,6 +1,6 @@
  European Travel Organization Database
 
-A relational database for a travel company that sells European tour packages. It stores customers, bookings, payments, hotels, tour guides and flights. Built with **Oracle SQL**.
+A relational database for a travel company that sells European tour packages. It stores customers, bookings, payments, hotels, tour guides and flights. Built with **MY SQL**.
 
 ## Project Files
 
