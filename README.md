@@ -60,4 +60,4 @@ WHERE payment_status = 'Successful';
 
 ## Author
 
-Ummadi Nithin Kumar Reddy.
+Ummadi Nithin Kumar Reddy
