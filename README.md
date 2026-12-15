@@ -58,6 +58,6 @@ WHERE payment_status = 'Successful';
 
 - MY SQL
 
-## Author
+## Author.
 
 Ummadi Nithin Kumar Reddy
